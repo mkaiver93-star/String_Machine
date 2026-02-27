@@ -1,0 +1,40 @@
+# Arduino build artifacts
+build/
+*.hex
+*.bin
+*.elf
+*.map
+*.ino.elf
+*.ino.hex
+*.ino.map
+
+# Arduino IDE cache / temp
+*.ino.cpp
+.arduino15/
+
+# Windows system files
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# macOS (if repo is ever opened on Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
